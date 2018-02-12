@@ -1,0 +1,17 @@
+* **April 2018**: Release as ready to use to discord botlists.
+
+  [ ] Nice user interface for available commands
+  [ ] Pass context around instead of conglomerates of message, server etc
+  [ ] Standard mod commands
+      [ ] mute
+      [ ] ban
+      [ ] kick
+      [ ] softban
+  [ ] Standard image commands
+  [ ] Advanced chat logging features
+  [ ] Advanced LaTeX rendering
+  [ ] All data stored in databases
+  [ ] Full and clear help documentation for all commands
+  [ ] Completely server customisable permissions system
+  [ ] Economy module
+  [ ] Profile and userdata manipulation
