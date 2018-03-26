@@ -1,10 +1,10 @@
 * **April 2018**: Release as ready to use to discord botlists.
 
   [ ] Nice user interface for available commands
-  [ ] Pass context around instead of conglomerates of message, server etc
+  [X] Pass context around instead of conglomerates of message, server etc
   [ ] Standard mod commands
       [ ] mute
-      [ ] ban
+      [X] ban
       [ ] kick
       [ ] softban
   [ ] Standard image commands
